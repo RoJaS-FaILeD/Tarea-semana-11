@@ -1,0 +1,6 @@
+El login permite identificar a un usuario antes de darle acceso a ciertas funciones de la plataforma.
+Una vez autenticado, el sistema reconoce quién está ingresando y qué permisos tiene.
+Algunas rutas deben estar protegidas porque pueden mostrar información privada o permitir acciones sensibles.
+Estas rutas deben restringirse solo a usuarios autorizados o con roles adecuados.
+No se deben exponer públicamente contraseñas, documentos de identidad, teléfonos, direcciones, tokens ni claves de API.
+La protección de datos ayuda a mantener la privacidad y la confianza de la comunidad.
